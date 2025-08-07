@@ -1,0 +1,338 @@
+body {
+    padding: 0%;
+    margin: 0%;
+    font-family: "Alegreya", serif;
+}
+
+/* section 1 */
+.main {
+    height: 100vh;
+    background-color: brown;
+    background-image: url(./images/drew-coffman-1872.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.main .nav-logo {
+    float: left;
+    margin-top: 25px;
+    margin-left: 10%;
+}
+
+.main .nav-links ul {
+    float: right;
+    margin-right: 50px;
+    margin-top: 40px;
+}
+
+.main .nav-links ul li {
+    display: inline-block;
+
+}
+
+.main .nav-links ul li a {
+    text-decoration: none;
+    color: azure;
+    margin: 0px 20px;
+    font-size: larger;
+    transition: all 0.5;
+
+}
+
+.main .nav-links ul li a:hover {
+    color: rgb(140, 109, 68);
+}
+
+.clr {
+    clear: both;
+}
+
+.hero-text {
+    text-align: center;
+    margin-top: 12%;
+    color: azure;
+}
+
+.main .hero-text h1 {
+    font-size: 50px;
+
+
+}
+
+.main .hero-text p {
+    font-size: x-large;
+}
+
+.button1 {
+    border: none;
+    background-color: rgb(140, 109, 68);
+    color: azure;
+    padding: 20px;
+    border-radius: 10%;
+    cursor: pointer;
+    transition: all 0.5s;
+    margin-right: 2%;
+}
+
+.button2 {
+    border: none;
+    background-color: black;
+    color: azure;
+    padding: 20px;
+    border-radius: 10%;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+.main .hero-text .button1:hover {
+    color: rgb(0, 0, 0);
+}
+
+.main .hero-text .button2:hover {
+    color: rgb(252, 143, 0);
+}
+
+/* end section 1 */
+
+
+/* sectiion2 */
+
+.sec2 {
+    background-color: rgba(194, 134, 65, 0.664);
+}
+
+.img2 {
+
+    display: inline-block;
+    width: 40%;
+}
+
+.img2 img {
+    width: 100%;
+    margin: 10%;
+    margin-left: 15%;
+
+}
+
+.sec2 .hero-text2 {
+
+    display: inline-block;
+    width: 40%;
+    vertical-align: top;
+    margin-left: 15%;
+    margin-top: 10%;
+
+}
+
+
+
+.hero-text2 .icons {
+    display: inline-block;
+
+}
+
+.hero-text2 .icons ul li {
+    display: inline-block;
+
+}
+
+.hero-text2 .icons img {
+    border-radius: 50%;
+    background-color: azure;
+    width: 30px;
+
+
+}
+
+
+/* sectiion2 */
+
+
+
+/* start section3 */
+
+.sec3 {
+    background-color: rgba(84, 65, 44, 0.664);
+
+
+}
+
+.img3 {
+
+    display: inline-block;
+    width: 40%;
+}
+
+.img3 img {
+    width: 100%;
+    margin: 10%;
+    margin-left: 15%;
+
+}
+
+.sec3 .hero-text3 {
+
+    display: inline-block;
+    width: 40%;
+    vertical-align: top;
+    margin-left: 10%;
+    margin-top: 10%;
+
+}
+
+
+/* end section 3 */
+
+
+
+
+/* start section4 */
+
+
+.sec4 .hero-text4 {
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 30%;
+    display: inline-block;
+
+}
+
+.sec4 .hero-text4 p {
+    color: rgba(17, 16, 16, 0.895);
+}
+
+.sec4 .img4 .galarys {
+    float: left;
+    width: 27%;
+    text-align: center;
+    padding: 3%;
+}
+
+.img4 img {
+    width: 100%;
+
+}
+
+
+/* end section 4 */
+
+
+
+
+/* start section 5 */
+
+
+
+.img5 {
+
+    display: inline-block;
+    width: 40%;
+}
+
+.img5 img {
+    width: 100%;
+    margin: 10%;
+    margin-left: 15%;
+
+}
+
+.sec5 .hero-text5 {
+
+    display: inline-block;
+    width: 40%;
+    vertical-align: top;
+    margin-left: 15%;
+    margin-top: 10%;
+
+}
+
+
+
+.hero-text5 .icons2 {
+    display: inline-block;
+
+}
+
+.hero-text5 .icons2 ul li {
+    display: inline-block;
+
+}
+
+.hero-text5 .icons2 img {
+    border-radius: 50%;
+    background-color: rgb(148, 112, 21);
+    width: 30px;
+
+
+}
+
+/* end section 5 */
+
+
+
+/* start section6 */
+
+.sec6 {
+    padding-top: 50%;
+    width: 100%;
+    background-color: rgb(55, 53, 49);
+}
+
+.sec6 .about-us {
+    color: rgb(12, 13, 14);
+    display: block;
+    width: 14%;
+    text-align: left;
+    margin-left: 6%;
+    float: left;
+
+}
+
+.clear5 {
+    clear: both;
+}
+
+.sec6 .about-im {
+    background-image: url(./images/contact-details-map.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    margin-left: 10%;
+
+}
+
+/* end section6 */
+
+
+
+/* section 7 atart  */
+
+.sec7{
+    
+    background-color: rgba(47, 47, 38, 0.541);
+    
+}
+
+.sec7 .img7{
+    width: 15%;
+    margin-left: 40%;
+    margin-top: 5%;
+    display: inline-block;
+}
+.sec7 .img7 img{
+    width: 100%;
+}
+
+.sec7 .hero-text7 h5{
+    margin-left: 41%;
+    display: inline-block;
+ color: rgb(143, 96, 96);
+}
+
+
+
+
+
+/* section7 end */

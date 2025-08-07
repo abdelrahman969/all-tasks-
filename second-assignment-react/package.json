@@ -1,0 +1,12 @@
+{
+  "name": "meals-app",
+  "version": "1.0.0",
+  "description": "A meals application using TheMealDB API",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch scss:css"
+  },
+  "dependencies": {
+    "sass": "^1.69.5"
+  }
+} 

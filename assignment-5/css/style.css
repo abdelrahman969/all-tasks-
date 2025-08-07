@@ -1,0 +1,726 @@
+body {
+    padding: 0%;
+    margin: 0%;
+
+}
+
+:root {
+
+    --color-main: #CE1212;
+    --text-main: #212529;
+    --text-main-invert: #ffffff;
+    --background-primary: #ffffff;
+    --background-accent: gray;
+    --background-accent2: rgb(235, 235, 235);
+    --color-uni: red;
+    --text-white: white;
+
+}
+
+:root:has(#mode:checked) {
+
+    --color-main: #C17E1f;
+    --text-main: white;
+    --text-main-invert: black;
+    --background-primary: black;
+    --background-accent: chocolate;
+    --background-accent2: #212529;
+    --color-uni: rgb(221, 165, 44);
+    --text-white: white;
+
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+
+.container {
+    width: 85%;
+    margin: auto;
+
+}
+
+
+ul li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* start navbar */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    background-color: var(--background-primary);
+    z-index: 1000;
+}
+
+.content-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    color: var(--text-main);
+}
+
+
+.nav-logo h1 {
+    font-size: larger;
+}
+
+
+.nav-links ul li a {
+    transition: all .5s;
+}
+
+.nav-logo h1::after {
+    content: ".";
+    color: chocolate;
+}
+
+.nav-links ul li a::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: var(--color-main);
+}
+
+.nav-links ul li a:hover {
+    color: var(--background-accent);
+}
+
+.nav-links ul li a {
+    color: var(--text-main);
+}
+
+
+.nav-links ul {
+    display: flex;
+    padding: 0%;
+    margin: 0%;
+    gap: 20px;
+}
+
+.nav-mode .light {
+    display: none;
+}
+
+.nav-mode:has(#mode:checked) .night {
+    display: none;
+}
+
+.nav-mode:has(#mode:checked) .light {
+    display: block;
+}
+
+/* end navbar */
+
+
+/* ******************************************************************* */
+
+
+/* start home section */
+
+.home {
+
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--background-accent2);
+}
+
+.home-img img {
+    width: 100%;
+    filter: drop-shadow(0 0 0.75rem black);
+}
+
+.home-img img:hover{
+    animation-name: move;
+    animation: alternate .7s infinite move;
+}
+
+.home-img {
+    width: 100%;
+
+}
+
+
+.home-text {
+    width: 100%;
+    text-align: center;
+
+}
+.home-text p{
+    color: var( --text-main);
+}
+
+.home-btn {
+    width: 100%;
+}
+
+.home-content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-text h2 {
+    font-family: "Caveat", cursive;
+    font-size: x-large;
+    color: var(--text-main);
+    font-size: 50px;
+}
+
+.home-text p {
+    color: var();
+}
+
+.btn1 {
+    border-radius: 0px 25px 25px 25px;
+    background-color: var(--color-main);
+    padding: 15px;
+}
+
+.btn1 {
+    color: var(--text-main-invert);
+    transition: all .5s;
+}
+
+
+.btn1:hover {
+    background-color: var(--color-uni);
+}
+
+
+.home-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.btn-video {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-main);
+}
+
+.video-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.video-icon i {
+    position: relative;
+    z-index: 20;
+}
+
+.video-icon::before {
+    content: "";
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: var(--background-primary);
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.video-icon::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 50px;
+    background-color: var(--color-main);
+    right: 50%;
+    border-radius: 25px 0 0 25px;
+}
+
+/* end home section */
+
+
+
+
+
+/* start chef sectio */
+.chefs {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--background-primary);
+
+}
+
+
+.chef-content {
+    min-height: 100vh;
+}
+
+
+.chef-title {
+    text-align: center;
+    width: 100%;
+}
+
+.chef-title h1 {
+    font-size: large;
+    color: var(--text-main);
+}
+
+.chef-title p span {
+    color: var(--color-main);
+    font-size: larger;
+
+}
+
+.chef-img {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.img-details img {
+    width: 100%;
+
+}
+
+.img-details {
+    position: relative;
+    width: 100%;
+    transition: all .5s;
+    background-color: var(--background-accent2);
+    text-align: center;
+}
+
+.inner {
+    padding: 0px 20px 5px;
+}
+
+.inner p{
+    color: var(--text-main);
+}
+
+
+.img-details h1 {
+    text-align: center;
+    color: var(--text-main);
+}
+
+
+.icons-chef {
+    position: absolute;
+    background-color: rgba(128, 128, 128, 0.5);
+    width: 50px;
+    left: 100%;
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    border-radius: 10px;
+    opacity: 0;
+    transition: all .3s;
+    transition-delay: .5s;
+}
+
+.icons-chef i {
+    margin: 5px 0px;
+
+}
+
+
+.img-details:hover .icons-chef {
+    left: 80%;
+    opacity: 1;
+}
+
+.img-details:hover {
+    transform: scale(1.05);
+}
+
+
+/* end chef sectio */
+
+
+
+/* start section gallery */
+
+.gallery {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--background-accent2);
+}
+
+.content-gallery {
+    width: 100%;
+}
+
+.gallery-text {
+    width: 100%;
+    text-align: center;
+    color: var(--text-main);
+}
+
+.gallery-text span {
+    color: var(--color-main);
+}
+
+.gallery-img {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    border: solid 7px white;
+}
+
+.layer {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 100%;
+    background-color: rgb(0, 0, 0, .5);
+    transition: all .5s;
+    color: #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-img:hover .layer {
+
+    top: 0;
+
+}
+
+
+.gallery-img:hover img {
+
+    transform: scale(1.2);
+
+}
+
+
+
+
+.gallery-img img {
+    width: 100%;
+    display: block;
+    transition: all 1s;
+}
+
+.gallery-img {
+    margin-bottom: 10px;
+}
+
+.imges {
+    columns: 1;
+
+}
+
+
+/* send section gallery */
+
+
+
+/* start section contact us */
+
+
+
+.contact {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: var(--background-primary);
+}
+
+.conta-title {
+    width: 100%;
+    text-align: center;
+    color: var(--text-main);
+}
+
+.conta-title span {
+    margin-left: 5px;
+    color: var(--color-main);
+}
+
+.contact-map iframe {
+    width: 100%;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+
+
+.contact-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--color-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--background-primary);
+}
+
+.contact-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.contact-design {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--background-accent2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-text {
+    color: var(--text-main);
+}
+
+
+.contact-info form {
+    background-color: var(--background-accent2);
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+
+.contact-info input,
+textarea {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+    border: solid 2px gray;
+
+}
+
+
+.form-btn {
+    padding: 20px;
+    background-color: var(--color-main);
+    color: var(--text-main-invert);
+    border: none;
+    border-radius: 50px;
+    transition: all 1s;
+}
+
+.form-btn:hover {
+    background-color: var(--color-uni);
+}
+
+/* end section contact us */
+
+
+
+/* start section social media */
+.social {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-image: url(/images-mealify/images/textured-metal-background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: var(--text-white);
+
+
+}
+
+.div1 {
+    width: 100%;
+    padding-bottom: 20px;
+    font-size: larger;
+}
+
+.div1-inner span::after {
+    content: ".";
+    color: var(--color-main);
+}
+
+.div1-inner {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.div1-inner img {
+    width: 50px;
+}
+
+.div1-icons h6::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color:gray;
+
+}
+
+.div1-icons {
+    text-align: center;
+}
+
+.div1 h6 {
+    font-size: larger;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: x-large;
+
+}
+
+
+.subscribe input,button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: solid 1px black;
+
+}
+
+.subs-btn {
+    background-color: var(--color-main);
+    color: var(--text-main-invert);
+
+}
+
+
+.div2 {
+    font-size: larger;
+    padding-top: 10px;
+
+}
+
+
+.links2 span {
+    margin-right: 10px;
+    color: var(--color-main);
+}
+
+.links2 li {
+    margin-bottom: 10px;
+
+}
+
+
+
+.links2 li a {
+    color: white;
+}
+
+.inner-links1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-size: larger;
+
+}
+
+.hover {
+    transition: all .5s;
+
+}
+
+.hover:hover {
+    background-color: rgba(128, 128, 128, .5);
+
+}
+
+.hover:hover {
+    transform: translate(20px);
+}
+
+
+
+.div3 {
+
+    font-size: large;
+
+}
+
+.div3-icon {
+    margin-top: 10px;
+}
+
+
+.div3-inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.div3-icon i{
+    font-size: larger;
+    color: var(--color-main);
+}
+
+/* end section social media */
+
+@keyframes move {
+
+20%{
+    transform: rotate(-3deg);
+}
+
+30%{
+    transform:rotate(3deg);
+}
+
+40%{
+    transform: translate(3px);
+}
+
+50%{
+    transform: translate(-3px);
+}
+
+60%{
+    transform: translateY(2px);
+}
+
+70%{
+    transform: translateY(-2px);
+}
+
+80%{
+    transform: translateX(2);
+}
+90%{
+
+    transform: translateX(-2);
+}
+
+}
+
+
+
